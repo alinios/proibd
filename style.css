@@ -15,6 +15,11 @@ ul{margin:0;padding:0;list-style:none}
 
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:112px}
 .bar img{width:auto;height:92px}
+.bar nav{display:flex;flex-wrap:wrap;gap:12px;margin-left:auto}
+.nav{display:inline-block;padding:10px 20px;border:2px solid var(--blue);border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.nav:hover{background:var(--tint)}
+.nav[aria-current="page"]{background:var(--blue);color:#fff}
+@media(max-width:860px){.bar .wrap{flex-wrap:wrap;row-gap:12px;padding-bottom:12px}.bar nav{order:1;width:100%}}
 .bar .tel{color:var(--blue-dark);font-weight:700;white-space:nowrap}
 
 .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,80px);align-items:center;max-width:var(--max);margin:0 auto;padding:16px var(--gutter) 0}
@@ -37,6 +42,9 @@ section.blue a{color:#fff}
 .list li::before{content:"";flex:none;width:10px;height:10px;background:var(--blue);margin-right:14px;border-radius:50%}
 
 .big{font-size:clamp(1.8rem,4vw,3.2rem);font-weight:700;letter-spacing:-.02em;line-height:1.15;display:block;text-decoration:none;margin-bottom:12px}
+.page{min-height:55vh;padding-top:48px}
+.page h1{margin-bottom:24px}
+.page a.doc{color:#fff}
 footer{padding:32px 0;font-size:.95rem}
 footer p{margin:0;max-width:none}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}}
