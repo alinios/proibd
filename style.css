@@ -1,6 +1,6 @@
 :root{--ground:#fff;--tint:#eaf3fa;--ink:#17232f;--blue:#0a73b8;--blue-dark:#075588;--gutter:clamp(16px,4vw,48px);--max:1280px}
 *{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--ink);font:400 18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;display:flex;flex-direction:column;min-height:100vh;min-height:min(100svh,1080px);background:var(--ground);color:var(--ink);font:400 18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
 img{display:block;max-width:100%;height:auto}
 a{color:var(--blue-dark);text-underline-offset:3px}
 a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
@@ -42,9 +42,9 @@ section.blue a{color:#fff}
 .list li::before{content:"";flex:none;width:10px;height:10px;background:var(--blue);margin-right:14px;border-radius:50%}
 
 .big{font-size:clamp(1.8rem,4vw,3.2rem);font-weight:700;letter-spacing:-.02em;line-height:1.15;display:block;text-decoration:none;margin-bottom:12px}
-.page{min-height:55vh;padding-top:48px}
+main{flex:1 0 auto}
+.page{padding-top:48px}
 .page h1{margin-bottom:24px}
-.page a.doc{color:#fff}
 footer{padding:32px 0;font-size:.95rem}
 footer p{margin:0;max-width:none}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}}
